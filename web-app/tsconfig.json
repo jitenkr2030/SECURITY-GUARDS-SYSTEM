@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    // ... other compiler options
+    "jsx": "react-jsx", // Make sure this line is present and correct
+    "esModuleInterop": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"]
+    }
+    // ... rest of compiler options
+  },
+  // ... rest of tsconfig.json
+}

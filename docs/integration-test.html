@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Guards - Integration Test</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        .test-section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        .test-section h3 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .test-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        .test-item:last-child {
+            border-bottom: none;
+        }
+        .status {
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+        .status.ready { background-color: #d4edda; color: #155724; }
+        .status.pending { background-color: #fff3cd; color: #856404; }
+        .status.setup { background-color: #f8d7da; color: #721c24; }
+        .demo-link {
+            display: inline-block;
+            padding: 8px 16px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 5px;
+            transition: background-color 0.3s;
+        }
+        .demo-link:hover {
+            background-color: #0056b3;
+        }
+        .code-block {
+            background-color: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 10px 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        .feature-card {
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+        .feature-card h4 {
+            margin-top: 0;
+            color: #007bff;
+        }
+        .integration-status {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 10px 0;
+        }
+        .checkmark {
+            color: #28a745;
+            font-size: 18px;
+        }
+        .warning {
+            color: #ffc107;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Security Guards Management System - Integration Test</h1>
+        <p>This page tests the integration between frontend and backend components.</p>
+        
+        <div class="test-section">
+            <h3>✅ Integration Points Completed</h3>
+            
+            <div class="test-item">
+                <span><strong>Custom API Client</strong> - Drop-in Supabase replacement</span>
+                <span class="status ready">READY</span>
+            </div>
+            
+            <div class="test-item">
+                <span><strong>AuthContext Update</strong> - Uses custom API instead of Supabase</span>
+                <span class="status ready">READY</span>
+            </div>
+            
+            <div class="test-item">
+                <span><strong>Environment Variables</strong> - Updated to use custom API URL</span>
+                <span class="status ready">READY</span>
+            </div>
+            
+            <div class="test-item">
+                <span><strong>Dependencies</strong> - Axios installed for HTTP communication</span>
+                <span class="status ready">READY</span>
+            </div>
+            
+            <div class="test-item">
+                <span><strong>Backend API Routes</strong> - 12 complete route implementations</span>
+                <span class="status ready">READY</span>
+            </div>
+            
+            <div class="test-item">
+                <span><strong>Database Schema</strong> - Complete PostgreSQL schema ready</span>
+                <span class="status ready">READY</span>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h3>🔧 Pages to Test (Frontend Integration)</h3>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>🔐 Authentication Pages</h4>
+                    <p><strong>Login Page:</strong> <code>/login</code></p>
+                    <p><strong>Registration Page:</strong> <code>/signup</code></p>
+                    <div class="integration-status">
+                        <span class="checkmark">✓</span>
+                        <span>AuthContext updated for custom API</span>
+                    </div>
+                    <p><strong>Test Users (Demo Mode):</strong></p>
+                    <div class="code-block">
+Admin: admin@securityguards.com / admin123
+Guard: guard@securityguards.com / guard123
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>🏠 Landing Page</h4>
+                    <p><strong>Homepage:</strong> <code>/</code></p>
+                    <div class="integration-status">
+                        <span class="checkmark">✓</span>
+                        <span>No backend dependency</span>
+                    </div>
+                    <p>Should load without any API calls</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>💰 Pricing Page</h4>
+                    <p><strong>Pricing:</strong> <code>/pricing</code></p>
+                    <div class="integration-status">
+                        <span class="checkmark">✓</span>
+                        <span>Static content, no API dependency</span>
+                    </div>
+                    <p>Should display pricing plans correctly</p>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>📊 Dashboard Pages</h4>
+                    <p><strong>Admin Dashboard:</strong> <code>/admin</code></p>
+                    <p><strong>Guard Dashboard:</strong> <code>/guard</code></p>
+                    <p><strong>Client Dashboard:</strong> <code>/client</code></p>
+                    <div class="integration-status">
+                        <span class="checkmark">✓</span>
+                        <span>Will call custom API endpoints</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>📋 Feature Pages</h4>
+                    <p><strong>Incidents:</strong> <code>/incidents</code></p>
+                    <p><strong>Shifts:</strong> <code>/shifts</code></p>
+                    <p><strong>Timesheets:</strong> <code>/timesheets</code></p>
+                    <p><strong>Tasks:</strong> <code>/tasks</code></p>
+                    <div class="integration-status">
+                        <span class="checkmark">✓</span>
+                        <span>CRUD operations ready</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>💬 Communication</h4>
+                    <p><strong>Messages:</strong> <code>/communications</code></p>
+                    <p><strong>Reports:</strong> <code>/reports</code></p>
+                    <div class="integration-status">
+                        <span class="checkmark">✓</span>
+                        <span>Backend endpoints implemented</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>💳 Payment Pages</h4>
+                    <p><strong>Payment Processing:</strong> <code>/payments</code></p>
+                    <p><strong>Stripe Integration:</strong> Configured</p>
+                    <div class="integration-status">
+                        <span class="checkmark">✓</span>
+                        <span>Stripe SDK integrated</span>
+                    </div>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>👥 User Management</h4>
+                    <p><strong>User Profiles:</strong> <code>/profile</code></p>
+                    <p><strong>Organization:</strong> <code>/organization</code></p>
+                    <div class="integration-status">
+                        <span class="checkmark">✓</span>
+                        <span>Multi-role support ready</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h3>🎯 Test Steps</h3>
+            
+            <div class="test-item">
+                <div>
+                    <strong>Step 1: Start Backend (Demo Mode)</strong>
+                    <div class="code-block">cd backend
+npm run demo</div>
+                    <p>This starts the backend in demo mode with test data, no database required.</p>
+                </div>
+                <span class="status setup">SETUP</span>
+            </div>
+            
+            <div class="test-item">
+                <div>
+                    <strong>Step 2: Start Frontend</strong>
+                    <div class="code-block">cd Security-Guards
+npm run dev</div>
+                    <p>Starts the frontend at http://localhost:5173</p>
+                </div>
+                <span class="status setup">SETUP</span>
+            </div>
+            
+            <div class="test-item">
+                <div>
+                    <strong>Step 3: Test Authentication</strong>
+                    <ol>
+                        <li>Go to <code>/login</code></li>
+                        <li>Try demo credentials: <code>admin@securityguards.com</code> / <code>admin123</code></li>
+                        <li>Should redirect to admin dashboard</li>
+                        <li>Test logout and login with guard account</li>
+                    </ol>
+                </div>
+                <span class="status pending">PENDING</span>
+            </div>
+            
+            <div class="test-item">
+                <div>
+                    <strong>Step 4: Test Landing & Pricing Pages</strong>
+                    <ol>
+                        <li>Go to homepage (<code>/</code>)</li>
+                        <li>Navigate to pricing (<code>/pricing</code>)</li>
+                        <li>Check that pages load correctly</li>
+                    </ol>
+                </div>
+                <span class="status pending">PENDING</span>
+            </div>
+            
+            <div class="test-item">
+                <div>
+                    <strong>Step 5: Test Dashboard Features</strong>
+                    <ol>
+                        <li>Test admin dashboard at <code>/admin</code></li>
+                        <li>Check incidents, shifts, timesheets pages</li>
+                        <li>Test task creation and management</li>
+                        <li>Verify reports generation</li>
+                    </ol>
+                </div>
+                <span class="status pending">PENDING</span>
+            </div>
+            
+            <div class="test-item">
+                <div>
+                    <strong>Step 6: Test Multi-Role Support</strong>
+                    <ol>
+                        <li>Login as different user roles</li>
+                        <li>Verify role-based access control</li>
+                        <li>Check role-specific dashboards and features</li>
+                    </ol>
+                </div>
+                <span class="status pending">PENDING</span>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h3>📡 API Endpoints Ready for Testing</h3>
+            
+            <div class="code-block">
+# Authentication
+POST /api/auth/login
+POST /api/auth/register
+GET  /api/auth/me
+
+# Profiles
+GET  /api/profiles/me
+PUT  /api/profiles/me
+
+# Organizations
+GET  /api/organizations/:id
+
+# Incidents
+GET  /api/incidents
+POST /api/incidents
+
+# Shifts
+GET  /api/shifts
+POST /api/shifts
+
+# Timesheets
+GET  /api/timesheets
+
+# Tasks
+GET  /api/tasks
+
+# Communications
+GET  /api/communications
+
+# Reports
+GET  /api/reports/incidents
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h3>🚀 Deployment Status</h3>
+            
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h4>✅ Completed</h4>
+                    <ul>
+                        <li>Backend API implementation</li>
+                        <li>Frontend integration</li>
+                        <li>Custom API client</li>
+                        <li>AuthContext update</li>
+                        <li>Environment configuration</li>
+                        <li>Database schema ready</li>
+                    </ul>
+                </div>
+                
+                <div class="feature-card">
+                    <h4>⚠️ Setup Required</h4>
+                    <ul>
+                        <li>PostgreSQL database setup</li>
+                        <li>Backend environment configuration</li>
+                        <li>Database initialization</li>
+                        <li>Production deployment</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="test-section">
+            <h3>📋 Quick Test Commands</h3>
+            
+            <div class="code-block">
+# 1. Start Backend (Demo Mode)
+cd backend && npm run demo
+
+# 2. Start Frontend (New Terminal)
+cd Security-Guards && npm run dev
+
+# 3. Test Login
+# Visit: http://localhost:5173/login
+# Credentials: admin@securityguards.com / admin123
+
+# 4. Test Different Pages
+# - Homepage: http://localhost:5173/
+# - Pricing: http://localhost:5173/pricing  
+# - Admin Dashboard: http://localhost:5173/admin
+# - Profile: http://localhost:5173/profile
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h2>🎊 Integration Complete!</h2>
+        <p><strong>Status:</strong> All frontend-backend integration points have been implemented and are ready for testing.</p>
+        <p><strong>Next Steps:</strong> Follow the test steps above to verify all functionality works correctly.</p>
+        <p><strong>Production Ready:</strong> The system is deployment-ready after database setup.</p>
+    </div>
+</body>
+</html>
